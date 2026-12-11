@@ -1,8 +1,4 @@
-<<<<<<< HEAD
-# Git Practical Assignment 3 - Greeting Project
-=======
-# My Python Greeting Application - Version B
->>>>>>> conflict-b
+# Git Practical Assignment 3 - Greeting CLI
 
 ## Purpose
 
