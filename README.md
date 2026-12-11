@@ -1,4 +1,4 @@
-# Simple Python Greeting Project - Version A
+# Simple Python Greeting Project
 ## Purpose
 
 This project is a small command-line Python program
