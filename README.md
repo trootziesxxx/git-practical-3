@@ -1,4 +1,4 @@
-# Git Practical Assignment 3 - Greeting CLI
+# Simple Python Greeting Project - Version B
 
 ## Purpose
 
