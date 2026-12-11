@@ -1,5 +1,4 @@
-# Git Practical Assignment 3 - Greeting CLI
-
+# Simple Python Greeting Project - Version A
 ## Purpose
 
 This project is a small command-line Python program
