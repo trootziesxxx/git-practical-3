@@ -1,4 +1,4 @@
-# Simple Python Greeting Project
+# My Python Greeting Application - Version B
 
 ## Purpose
 
