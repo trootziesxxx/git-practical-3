@@ -1,5 +1,5 @@
 <<<<<<< HEAD
-# Git Practical Assignment 3 - Conflict A
+# Git Practical Assignment 3 - Conflict B
 =======
 # My Python Greeting Application - Version B
 >>>>>>> conflict-b
