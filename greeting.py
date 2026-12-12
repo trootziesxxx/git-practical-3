@@ -1,3 +1,4 @@
+# LA1326-3: Trim whitespace and validate alphabetic user name input
 def make_greeting(name):
     """Return a friendly greeting for a non-empty name."""
     cleaned_name = name.strip()
