@@ -1,3 +1,4 @@
+# LA1326-4: Add morning, afternoon, and evening greeting logic
 def make_greeting(name):
     """Return a friendly greeting for a non-empty name."""
     cleaned_name = name.strip()
